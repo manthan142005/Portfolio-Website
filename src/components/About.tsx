@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          Aspiring Full-Stack Developer with expertise in the MERN stack and a strong interest in Artificial Intelligence and Machine Learning. Skilled in developing responsive web applications, designing RESTful APIs, integrating AI services, and working across the full software development lifecycle. Passionate about solving real-world problems through scalable, intelligent, and user-centric solutions.
         </p>
       </div>
     </div>
