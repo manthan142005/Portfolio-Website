@@ -30,6 +30,10 @@ const Work = () => {
     let translateX: number = 0;
 
     function setTranslateX() {
+      if (window.innerWidth <= 768) {
+        translateX = 0;
+        return;
+      }
       const box = document.getElementsByClassName("work-box");
       if (box.length === 0) return;
       const rectLeft = document

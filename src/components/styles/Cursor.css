@@ -31,3 +31,10 @@
     --size: 0px;
   }
 }
+
+@media only screen and (max-width: 1024px), (hover: none) and (pointer: coarse) {
+  .cursor-main {
+    display: none !important;
+  }
+}
+

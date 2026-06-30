@@ -292,6 +292,7 @@
   .what-box-in {
     height: 500px;
     margin-left: -50px;
+    display: flex;
   }
   .what-content {
     padding: 50px;
@@ -338,7 +339,8 @@
   }
   .what-box-in {
     margin-left: 0px;
-    height: 450px;
+    height: 480px;
+    display: flex;
   }
   .what-content h5,
   .what-content-flex {
@@ -383,6 +385,22 @@
   .what-box {
     max-width: calc(100% - 25px);
     margin: 0;
+  }
+}
+@media only screen and (max-width: 500px) {
+  .what-box-in {
+    height: 580px;
+  }
+  .what-content h3 {
+    font-size: 20px;
+  }
+  .what-content p {
+    font-size: 11px;
+    line-height: 14px;
+  }
+  .what-tags {
+    font-size: 10px;
+    padding: 1px 5px;
   }
 }
 @media only screen and (min-width: 1950px) {
