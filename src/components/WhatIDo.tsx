@@ -88,23 +88,23 @@ const WhatIDo = () => {
 
             <div className="what-content-in">
               <h3>DEVELOP</h3>
-              <h4>Full-Stack Engineering</h4>
+              <h4>Java Full-Stack Engineering</h4>
               <p>
-                Building robust, responsive, and scalable web applications utilizing the MERN stack. Proficient in designing secure RESTful APIs, managing database architectures, and cloud deployments.
+                Building scalable, secure, and user-focused web applications with Java and Spring Boot on the backend, React on the frontend, and MySQL for structured data management. Implementing secure authentication with Spring Security, JWT, and BCrypt.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">React.js</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">Mongoose</div>
+                <div className="what-tags">Java</div>
+                <div className="what-tags">Spring Boot</div>
+                <div className="what-tags">Spring Security</div>
+                <div className="what-tags">JWT</div>
+                <div className="what-tags">BCrypt</div>
+                <div className="what-tags">React</div>
+                <div className="what-tags">MySQL</div>
+                <div className="what-tags">REST APIs</div>
                 <div className="what-tags">HTML5 & CSS3</div>
-                <div className="what-tags">Bootstrap</div>
                 <div className="what-tags">Git & GitHub</div>
-                <div className="what-tags">AWS</div>
+                <div className="what-tags">Docker</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -128,24 +128,23 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>AI & ML</h3>
-              <h4>Intelligent Systems</h4>
+              <h3>AI & CLOUD</h3>
+              <h4>Intelligent & Scalable Solutions</h4>
               <p>
-                Integrating state-of-the-art Artificial Intelligence and Machine Learning models. Experienced in building RAG pipelines, leveraging LLM APIs, audio transcription, and agent orchestration.
+                Exploring AI integration and cloud technologies to build intelligent software solutions. Designing AI-powered features using Spring AI and LLM APIs with Retrieval-Augmented Generation (RAG) for context-aware, symptom-based guidance and smart recommendations.
               </p>
               <h5>Core Tech & Concepts</h5>
               <div className="what-content-flex">
+                <div className="what-tags">Spring AI</div>
+                <div className="what-tags">LLM APIs</div>
+                <div className="what-tags">RAG</div>
                 <div className="what-tags">AI Integration</div>
-                <div className="what-tags">Machine Learning</div>
-                <div className="what-tags">Deep Learning</div>
-                <div className="what-tags">Gemini & OpenAI</div>
-                <div className="what-tags">LangChain</div>
-                <div className="what-tags">Whisper API</div>
-                <div className="what-tags">Socket.io</div>
-                <div className="what-tags">RAG Pipelines</div>
-                <div className="what-tags">DSA</div>
+                <div className="what-tags">AWS</div>
+                <div className="what-tags">Docker</div>
+                <div className="what-tags">Cloud Deployment</div>
                 <div className="what-tags">OOP</div>
                 <div className="what-tags">MVC & SDLC</div>
+                <div className="what-tags">DSA</div>
               </div>
               <div className="what-arrow"></div>
             </div>

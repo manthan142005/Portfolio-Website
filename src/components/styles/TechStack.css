@@ -1,0 +1,214 @@
+/* TechStack.css */
+.techstack-section {
+  width: 100%;
+  padding: 100px 0 120px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.techstack-header {
+  margin-bottom: 50px;
+}
+
+.techstack-section h2 {
+  font-size: 70px;
+  font-weight: 500;
+  margin: 0 0 15px;
+  letter-spacing: -0.02em;
+}
+
+.techstack-section h2 > span {
+  color: var(--accentColor);
+}
+
+.techstack-subtitle {
+  font-size: 16px;
+  color: #a19fad;
+  font-weight: 300;
+  margin: 0;
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+/* Category Filter Tabs */
+.tech-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 45px;
+}
+
+.tech-tab-btn {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #c4c1ca;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 8px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: inherit;
+}
+
+.tech-tab-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.tech-tab-btn.active {
+  background: var(--accentColor);
+  color: #0b080c;
+  font-weight: 600;
+  border-color: var(--accentColor);
+  box-shadow: 0 0 20px rgba(194, 164, 255, 0.35);
+}
+
+/* Skills Grid */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Tech Card */
+.tech-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.tech-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(194, 164, 255, 0.08),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.tech-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(194, 164, 255, 0.3);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+}
+
+.tech-card:hover::before {
+  opacity: 1;
+}
+
+/* Icon Container */
+.tech-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.3s ease;
+}
+
+.tech-card:hover .tech-icon-wrap {
+  transform: scale(1.08);
+  box-shadow: 0 0 18px var(--icon-glow, rgba(194, 164, 255, 0.25));
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Info */
+.tech-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.tech-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #eae5ec;
+  margin: 0;
+}
+
+.tech-category-tag {
+  font-size: 11px;
+  font-weight: 400;
+  color: #8f8b98;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media only screen and (max-width: 1024px) {
+  .techstack-section h2 {
+    font-size: 55px;
+  }
+  .tech-grid {
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 16px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .techstack-section {
+    padding: 60px 0 80px;
+  }
+  .techstack-section h2 {
+    font-size: 42px;
+  }
+  .tech-tabs {
+    gap: 8px;
+    margin-bottom: 30px;
+  }
+  .tech-tab-btn {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .tech-card {
+    padding: 18px 14px;
+    gap: 10px;
+  }
+  .tech-icon-wrap {
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+  }
+  .tech-name {
+    font-size: 14px;
+  }
+  .tech-category-tag {
+    font-size: 10px;
+  }
+}
+
+@media only screen and (max-width: 420px) {
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+}

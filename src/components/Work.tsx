@@ -1,78 +1,29 @@
 import "./styles/Work.css";
-import WorkImage from "./WorkImage";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useGSAP } from "@gsap/react";
+import { MdArrowOutward } from "react-icons/md";
 
-gsap.registerPlugin(useGSAP);
+const techStack = [
+  "Java",
+  "Spring Boot",
+  "React",
+  "MySQL",
+  "Spring Security",
+  "JWT",
+  "BCrypt",
+  "Spring AI",
+  "LLM APIs",
+  "RAG",
+  "Docker",
+  "AWS",
+];
 
-const projects = [
-  {
-    num: "01",
-    name: "Meeting Ghost",
-    category: "Real-time AI Note Taker",
-    tools: "React.js, Node.js, Express.js, MongoDB, Gemini/OpenAI API, Whisper API, LangChain, Socket.io",
-    image: "/images/meeting_ghost.png",
-    link: "https://github.com/manthan142005/Meeting-Ghost"
-  },
-  {
-    num: "02",
-    name: "SafeRoute",
-    category: "AI Women's Safety Navigator",
-    tools: "React.js, Node.js, Express.js, MongoDB, Google Maps API, OpenAI/Gemini API",
-    image: "/images/saferoute.png",
-    link: "https://github.com/manthan142005/SafeRoute"
-  }
+const highlights = [
+  "Developing a healthcare platform integrating hospital appointment booking, doctor search & ranking, and centralized digital medical records.",
+  "Designing AI-powered doctor recommendations and a healthcare chatbot using Spring AI/LLM APIs and Retrieval-Augmented Generation (RAG) for symptom-based guidance and doctor-reviewed preliminary prescription suggestions.",
+  "Building secure authentication and role-based access using Spring Security, JWT, and BCrypt, with MySQL for structured patient, appointment, prescription, and health-tracking data.",
+  "Planning interactive health-tracking dashboards with React charts and cloud deployment using Docker and AWS.",
 ];
 
 const Work = () => {
-  useGSAP(() => {
-    let translateX: number = 0;
-
-    function setTranslateX() {
-      if (window.innerWidth <= 768) {
-        translateX = 0;
-        return;
-      }
-      const box = document.getElementsByClassName("work-box");
-      if (box.length === 0) return;
-      const rectLeft = document
-        .querySelector(".work-container")!
-        .getBoundingClientRect().left;
-      const rect = box[0].getBoundingClientRect();
-      const parentWidth = box[0].parentElement!.getBoundingClientRect().width;
-      let padding: number =
-        parseInt(window.getComputedStyle(box[0]).padding) / 2;
-      translateX = rect.width * box.length - (rectLeft + parentWidth) + padding;
-    }
-
-    setTranslateX();
-
-    if (translateX <= 0) return;
-
-    let timeline = gsap.timeline({
-      scrollTrigger: {
-        trigger: ".work-section",
-        start: "top top",
-        end: `+=${translateX}`, // Use actual scroll width
-        scrub: true,
-        pin: true,
-        id: "work",
-      },
-    });
-
-    timeline.to(".work-flex", {
-      x: -translateX,
-      ease: "none",
-    });
-
-    // Clean up (optional, good practice)
-    return () => {
-      timeline.kill();
-      ScrollTrigger.getById("work")?.kill();
-    };
-  }, []);
-
   return (
     <div className="work-section" id="work">
       <div className="work-container section-container">
@@ -80,23 +31,50 @@ const Work = () => {
           My <span>Work</span>
         </h2>
         <div className="work-flex">
-          {projects.map((project) => (
-            <div className="work-box" key={project.num}>
-              <div className="work-info">
-                <div className="work-title">
-                  <h3>{project.num}</h3>
-
-                  <div>
-                    <h4>{project.name}</h4>
-                    <p>{project.category}</p>
-                  </div>
+          <div className="work-box">
+            {/* ── Left: info ── */}
+            <div className="work-info">
+              <div className="work-title">
+                <h3>01</h3>
+                <div>
+                  <h4>MediAssist</h4>
+                  <p>AI-Powered Healthcare Management Platform</p>
                 </div>
-                <h4>Tools and features</h4>
-                <p>{project.tools}</p>
               </div>
-              <WorkImage image={project.image} alt={project.name} link={project.link} />
+
+              {/* Tech stack tags */}
+              <div className="work-tags">
+                {techStack.map((t) => (
+                  <span key={t} className="work-tag">{t}</span>
+                ))}
+              </div>
+
+              {/* Bullet highlights */}
+              <ul className="work-highlights">
+                {highlights.map((h, i) => (
+                  <li key={i}>{h}</li>
+                ))}
+              </ul>
+
+              {/* GitHub link */}
+              <a
+                className="work-cta"
+                href="https://github.com/manthan142005"
+                target="_blank"
+                rel="noreferrer"
+                data-cursor="disable"
+              >
+                View on GitHub <MdArrowOutward />
+              </a>
             </div>
-          ))}
+
+            {/* ── Right: image ── */}
+            <div className="work-image">
+              <div className="work-image-in">
+                <img src="/images/mediassist.jpg" alt="MediAssist" />
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
